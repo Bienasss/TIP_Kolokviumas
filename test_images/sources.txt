@@ -1,0 +1,16 @@
+pakelta_01.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/A_style_of_vrikshasana_4.JPG/960px-A_style_of_vrikshasana_4.JPG|File:A style of vrikshasana 4.JPG
+pakelta_02.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Postura_da_%C3%81rvore_Yoga.jpg/960px-Postura_da_%C3%81rvore_Yoga.jpg|File:Postura da Árvore Yoga.jpg
+pakelta_03.jpg|https://upload.wikimedia.org/wikipedia/commons/b/ba/Tree_Pose_with_the_trees%21.jpg|File:Tree Pose with the trees!.jpg
+pakelta_04.png|https://upload.wikimedia.org/wikipedia/commons/f/f6/Tree_pose_at_home.png|File:Tree pose at home.png
+pakelta_05.jpg|https://upload.wikimedia.org/wikipedia/commons/7/72/Vriksasana_Yoga-Asana_Nina-Mel.jpg|File:Vriksasana Yoga-Asana Nina-Mel.jpg
+pakelta_07.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Game_touch-me-not_%28standing_on_one-leg_%29.jpg/960px-Game_touch-me-not_%28standing_on_one-leg_%29.jpg|File:Game touch-me-not (standing on one-leg ).jpg
+pakelta_08.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Mr-yoga-lord_of_dance_5.jpg/960px-Mr-yoga-lord_of_dance_5.jpg|File:Mr-yoga-lord of dance 5.jpg
+pakelta_09.jpg|https://upload.wikimedia.org/wikipedia/commons/7/75/Natarajasana_Yoga-Asana_Nina-Mel.jpg|File:Natarajasana Yoga-Asana Nina-Mel.jpg
+pakelta_10.jpg|https://upload.wikimedia.org/wikipedia/commons/5/56/Utthita-Hasta-Padangusthasana_Yoga-Asana_Nina-Mel.jpg|File:Utthita-Hasta-Padangusthasana Yoga-Asana Nina-Mel.jpg
+pakelta_11.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Utthita_Hasta_Padangusthasana_-_Standing_Big_Toe_Hold.jpg/960px-Utthita_Hasta_Padangusthasana_-_Standing_Big_Toe_Hold.jpg|File:Utthita Hasta Padangusthasana - Standing Big Toe Hold.jpg
+nuleista_01.jpg|https://upload.wikimedia.org/wikipedia/commons/5/53/Mr-yoga-mountain-pose-1.jpg|File:Mr-yoga-mountain-pose-1.jpg
+nuleista_02.jpg|https://upload.wikimedia.org/wikipedia/commons/3/3e/Mr-yoga-mountain-pose-2.jpg|File:Mr-yoga-mountain-pose-2.jpg
+nuleista_03.jpg|https://upload.wikimedia.org/wikipedia/commons/8/8d/Tadasana.jpg|File:Tadasana.jpg
+nuleista_04.jpg|https://upload.wikimedia.org/wikipedia/commons/6/6f/Tadasana_Yoga-Asana_Nina-Mel.jpg|File:Tadasana Yoga-Asana Nina-Mel.jpg
+nuleista_05.jpg|https://upload.wikimedia.org/wikipedia/commons/0/00/Tadasana_yoga_pose.jpg|File:Tadasana yoga pose.jpg
+nuleista_06.jpg|https://upload.wikimedia.org/wikipedia/commons/2/23/Red_Ao_dai_%28crop_full_body%29.JPG|File:Red Ao dai (crop full body).JPG

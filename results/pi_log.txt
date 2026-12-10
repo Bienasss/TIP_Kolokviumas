@@ -1,0 +1,38 @@
+nuleista_01.jpg: PEDA NULEISTA  (skirtumas 0.03 kojos ilgio), MoveNet 26 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.03 kojos ilgio
+nuleista_02.jpg: PEDA NULEISTA  (skirtumas 0.04 kojos ilgio), MoveNet 25 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.04 kojos ilgio
+nuleista_03.jpg: PEDA NULEISTA  (skirtumas 0.04 kojos ilgio), MoveNet 22 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.04 kojos ilgio
+nuleista_04.jpg: PEDA NULEISTA  (skirtumas 0.02 kojos ilgio), MoveNet 23 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.02 kojos ilgio
+nuleista_05.jpg: PEDA NULEISTA  (skirtumas 0.04 kojos ilgio), MoveNet 22 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.04 kojos ilgio
+nuleista_06.jpg: PEDA NULEISTA  (skirtumas 0.03 kojos ilgio), MoveNet 23 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.03 kojos ilgio
+nuleista_07_pexels.jpg: PEDA NULEISTA  (skirtumas 0.22 kojos ilgio), MoveNet 53 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.22 kojos ilgio
+nuleista_dance_000.jpg: PEDA NULEISTA  (skirtumas 0.07 kojos ilgio), MoveNet 22 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.07 kojos ilgio
+nuleista_dance_009.jpg: PEDA NULEISTA  (skirtumas 0.02 kojos ilgio), MoveNet 22 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.02 kojos ilgio
+nuleista_dance_021.jpg: PEDA NULEISTA  (skirtumas 0.10 kojos ilgio), MoveNet 22 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.10 kojos ilgio
+nuleista_dance_033.jpg: PEDA NULEISTA  (skirtumas 0.01 kojos ilgio), MoveNet 22 ms
+    UART -> POSE:PEDA NULEISTA;skirtumas 0.01 kojos ilgio
+pakelta_01.jpg: PEDA PAKELTA   (KAIRE, skirtumas 1.00 kojos ilgio), MoveNet 25 ms
+    UART -> POSE:PEDA PAKELTA;KAIRE, skirtumas 1.00 kojos ilgio
+pakelta_03.jpg: PEDA PAKELTA   (DESINE, skirtumas 1.27 kojos ilgio), MoveNet 21 ms
+    UART -> POSE:PEDA PAKELTA;DESINE, skirtumas 1.27 kojos ilgio
+pakelta_05.jpg: PEDA PAKELTA   (KAIRE, skirtumas 1.41 kojos ilgio), MoveNet 23 ms
+    UART -> POSE:PEDA PAKELTA;KAIRE, skirtumas 1.41 kojos ilgio
+pakelta_08.jpg: PEDA PAKELTA   (KAIRE, skirtumas 2.10 kojos ilgio), MoveNet 24 ms
+    UART -> POSE:PEDA PAKELTA;KAIRE, skirtumas 2.10 kojos ilgio
+pakelta_09.jpg: PEDA PAKELTA   (DESINE, skirtumas 2.02 kojos ilgio), MoveNet 23 ms
+    UART -> POSE:PEDA PAKELTA;DESINE, skirtumas 2.02 kojos ilgio
+pakelta_10.jpg: PEDA PAKELTA   (DESINE, skirtumas 1.59 kojos ilgio), MoveNet 22 ms
+    UART -> POSE:PEDA PAKELTA;DESINE, skirtumas 1.59 kojos ilgio
+pakelta_11.jpg: PEDA PAKELTA   (DESINE, skirtumas 1.77 kojos ilgio), MoveNet 25 ms
+    UART -> POSE:PEDA PAKELTA;DESINE, skirtumas 1.77 kojos ilgio
+pakelta_04.png: PEDA PAKELTA   (DESINE, skirtumas 0.96 kojos ilgio), MoveNet 24 ms
+    UART -> POSE:PEDA PAKELTA;DESINE, skirtumas 0.96 kojos ilgio

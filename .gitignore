@@ -1,3 +1,18 @@
+# COCO anotacijos ir nuotraukos (atsisiunčiamos, ~480 MB)
+coco/annotations/
+coco/*.zip
+coco/sample/
+coco/coco_selected*.csv
+# neapdoroti atsisiuntimai ir tarpiniai rezultatai
+test_images/raw/
+test_images/excluded/
+results/raw/
+results/pi_log_raw.txt
+__pycache__/
+*.pyc
+~$*
+
+# --- GitHub Python šablonas ---
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

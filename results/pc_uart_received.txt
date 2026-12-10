@@ -1,0 +1,19 @@
+10:20:23.051  POSE:PEDA NULEISTA;skirtumas 0.03 kojos ilgio
+10:20:23.101  POSE:PEDA NULEISTA;skirtumas 0.04 kojos ilgio
+10:20:23.143  POSE:PEDA NULEISTA;skirtumas 0.04 kojos ilgio
+10:20:23.183  POSE:PEDA NULEISTA;skirtumas 0.02 kojos ilgio
+10:20:23.221  POSE:PEDA NULEISTA;skirtumas 0.04 kojos ilgio
+10:20:23.255  POSE:PEDA NULEISTA;skirtumas 0.03 kojos ilgio
+10:20:23.384  POSE:PEDA NULEISTA;skirtumas 0.22 kojos ilgio
+10:20:23.516  POSE:PEDA NULEISTA;skirtumas 0.07 kojos ilgio
+10:20:23.561  POSE:PEDA NULEISTA;skirtumas 0.02 kojos ilgio
+10:20:23.592  POSE:PEDA NULEISTA;skirtumas 0.10 kojos ilgio
+10:20:23.624  POSE:PEDA NULEISTA;skirtumas 0.01 kojos ilgio
+10:20:23.666  POSE:PEDA PAKELTA;KAIRE, skirtumas 1.00 kojos ilgio
+10:20:23.710  POSE:PEDA PAKELTA;DESINE, skirtumas 1.27 kojos ilgio
+10:20:23.749  POSE:PEDA PAKELTA;KAIRE, skirtumas 1.41 kojos ilgio
+10:20:23.792  POSE:PEDA PAKELTA;KAIRE, skirtumas 2.10 kojos ilgio
+10:20:23.838  POSE:PEDA PAKELTA;DESINE, skirtumas 2.02 kojos ilgio
+10:20:23.878  POSE:PEDA PAKELTA;DESINE, skirtumas 1.59 kojos ilgio
+10:20:23.923  POSE:PEDA PAKELTA;DESINE, skirtumas 1.77 kojos ilgio
+10:20:23.984  POSE:PEDA PAKELTA;DESINE, skirtumas 0.96 kojos ilgio

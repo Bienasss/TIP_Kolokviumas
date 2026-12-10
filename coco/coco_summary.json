@@ -1,0 +1,78 @@
+{
+ "val": {
+  "n": 275,
+  "cm": {
+   "PEDA PAKELTA|PEDA PAKELTA": 16,
+   "PEDA PAKELTA|PEDA NULEISTA": 16,
+   "PEDA PAKELTA|NEZINOMA": 13,
+   "PEDA NULEISTA|PEDA PAKELTA": 4,
+   "PEDA NULEISTA|PEDA NULEISTA": 190,
+   "PEDA NULEISTA|NEZINOMA": 36
+  },
+  "acc_all": 0.7490909090909091,
+  "acc_known": 0.911504424778761,
+  "unknown": 0.17818181818181822,
+  "recall": {
+   "PEDA PAKELTA": 0.35555555555555557,
+   "PEDA NULEISTA": 0.8260869565217391
+  },
+  "precision": {
+   "PEDA PAKELTA": 0.8,
+   "PEDA NULEISTA": 0.9223300970873787
+  },
+  "ankle_err_median": 0.08237354560705415,
+  "ankle_within_10pct": 0.5707964601769911
+ },
+ "train": {
+  "n": 1000,
+  "cm": {
+   "PEDA PAKELTA|PEDA PAKELTA": 163,
+   "PEDA PAKELTA|PEDA NULEISTA": 184,
+   "PEDA PAKELTA|NEZINOMA": 153,
+   "PEDA NULEISTA|PEDA PAKELTA": 12,
+   "PEDA NULEISTA|PEDA NULEISTA": 408,
+   "PEDA NULEISTA|NEZINOMA": 80
+  },
+  "acc_all": 0.571,
+  "acc_known": 0.7444589308996089,
+  "unknown": 0.23299999999999998,
+  "recall": {
+   "PEDA PAKELTA": 0.326,
+   "PEDA NULEISTA": 0.816
+  },
+  "precision": {
+   "PEDA PAKELTA": 0.9314285714285714,
+   "PEDA NULEISTA": 0.6891891891891891
+  },
+  "ankle_err_median": 0.08593479168111401,
+  "ankle_within_10pct": 0.5514993481095176
+ },
+ "ms": {
+  "median": 21.77,
+  "p95": 22.0,
+  "max": 23.06,
+  "mean": 21.677427450980392
+ },
+ "collapse_missed": 0.265,
+ "collapse_hit": 0.0,
+ "recall_bins": [
+  [
+   0.3,
+   0.5,
+   283,
+   0.27208480565371024
+  ],
+  [
+   0.5,
+   0.8,
+   168,
+   0.4166666666666667
+  ],
+  [
+   0.8,
+   10,
+   93,
+   0.34408602150537637
+  ]
+ ]
+}
