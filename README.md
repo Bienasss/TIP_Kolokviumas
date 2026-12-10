@@ -34,13 +34,15 @@ Ataskaita: [Kolokviumas_pozos_atpazinimas.pdf](Kolokviumas_pozos_atpazinimas.pdf
 - **Modelis:** MoveNet SinglePose Lightning, TFLite float16 v4:
   https://www.tensorflow.org/hub/tutorials/movenet
   (`models/movenet_lightning_f16.tflite`)
-- **Testinės nuotraukos (19):** Wikimedia Commons, Pexels 4384679 ir MoveNet pamokos
-  `dance_input.gif` kadrai. Šaltiniai surašyti `test_images/sources.txt`.
+- **Testinės nuotraukos (19):** Wikimedia Commons (CC BY / CC BY-SA / viešoji nuosavybė), Pexels 4384679 (Yogendra Singh) ir MoveNet pamokos
+  `dance_input.gif` kadrai. Kiekvienos nuotraukos autorius, licencija ir nuoroda: `test_images/sources.txt`.
 - **COCO 2017 Keypoints:** https://cocodataset.org/#download
   - anotacijos: http://images.cocodataset.org/annotations/annotations_trainval2017.zip
     (naudoti `person_keypoints_val2017.json` ir `person_keypoints_train2017.json`)
   - nuotraukos siunčiamos po vieną iš `coco_url` (pvz. `http://images.cocodataset.org/val2017/...`)
   - atrinkta: 275 val2017 (visos tinkamos) + 1000 train2017 (500 pakelta + 500 nuleista, seed 42)
+  - citavimas: Lin T.-Y. ir kt., Microsoft COCO: Common Objects in Context, ECCV 2014, LNCS 8693, p. 740–755, DOI 10.1007/978-3-319-10602-1_48
+  - licencija: anotacijos CC BY 4.0, nuotraukos pagal Flickr naudojimo sąlygas
   - COCO nuotraukos ir anotacijos į repozitoriją neįtrauktos (~480 MB), bet jų sąrašas
     (`coco/coco_eval_list.csv`), Pi prognozės (`coco/coco_predictions.csv`) ir suvestinė
     (`coco/coco_summary.json`) yra.

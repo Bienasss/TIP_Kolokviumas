@@ -316,10 +316,19 @@ for s in [
     "MoveNet: Ultra fast and accurate pose detection model. TensorFlow Hub, "
     "https://www.tensorflow.org/hub/tutorials/movenet",
     "Modelis: google/movenet/singlepose/lightning (TFLite float16, v4).",
-    "Testinės nuotraukos: Wikimedia Commons (failų pavadinimai – test_images/sources.txt), "
-    "Pexels nuotrauka 4384679 ir dance_input.gif iš MoveNet pamokos.",
-    "Lin T.-Y. ir kt. Microsoft COCO: Common Objects in Context. ECCV 2014; "
-    "COCO 2017 keypoints, https://cocodataset.org (CC BY 4.0 anotacijos).",
+    "Testinės nuotraukos (3 pav.): 16 nuotraukų iš Wikimedia Commons – autoriai: Thamizhpparithi Maari, "
+    "lululemon athletica, Plankfad, Kennguru, Mr. Yoga, Hindisign, Khương Việt Hà; licencijos CC BY 2.0/3.0, "
+    "CC BY-SA 3.0/4.0, viešoji nuosavybė. Kiekvienos nuotraukos autorius, licencija ir nuoroda – "
+    "test_images/sources.txt repozitorijoje. Pakeitimai: dalis sumažinta, rezultatų paveiksluose nubrėžti "
+    "MoveNet taškai.",
+    "Yogendra Singh. A Shirtless Young Man Doing a Squat. Pexels, nuotrauka 4384679, Pexels licencija, "
+    "https://www.pexels.com/photo/4384679/ (naudota MoveNet pamokoje).",
+    "dance_input.gif – TensorFlow.js pose-detection pavyzdys, github.com/tensorflow/tfjs-models "
+    "(pose-detection/assets/dance_input.gif), Apache 2.0.",
+    "Lin T.-Y., Maire M., Belongie S. ir kt. Microsoft COCO: Common Objects in Context. "
+    "ECCV 2014, LNCS 8693, Springer, 2014, p. 740–755. DOI: 10.1007/978-3-319-10602-1_48.",
+    "COCO 2017 Keypoints duomenų rinkinys, https://cocodataset.org – anotacijos CC BY 4.0; "
+    "nuotraukos (5 pav.) – Flickr naudojimo sąlygos.",
     "Projekto repozitorija (kodas, COCO sąrašai ir prognozės, README – kas kur vykdyta): "
     "https://github.com/Bienasss/TIP_Kolokviumas",
 ]:
